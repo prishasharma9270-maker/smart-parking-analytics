@@ -1,0 +1,15 @@
+event_id,name,venue,start_ts,end_ts,expected_attendance,affected_lots
+E001,Cricket match,City Stadium,2026-09-05 19:30:00,2026-09-05 22:30:00,6587,S;D
+E002,Cricket match,City Stadium,2026-09-06 19:30:00,2026-09-06 22:30:00,9948,S;D;T
+E003,Cricket match,City Stadium,2026-09-18 19:30:00,2026-09-18 22:30:00,6398,S;D
+E004,Concert,City Stadium,2026-09-25 19:30:00,2026-09-25 22:30:00,7822,S;D
+E005,Cricket match,City Stadium,2026-09-26 19:30:00,2026-09-26 22:30:00,8941,S;D
+E006,Football match,City Stadium,2026-09-27 19:30:00,2026-09-27 22:30:00,10001,S;D;T
+E007,Cricket match,City Stadium,2026-10-02 19:30:00,2026-10-02 22:30:00,8236,S;D
+E008,Football match,City Stadium,2026-10-04 19:30:00,2026-10-04 22:30:00,8549,S;D
+E009,Cricket match,City Stadium,2026-10-19 19:30:00,2026-10-19 22:30:00,7609,S;D
+E010,Concert,City Stadium,2026-10-23 19:30:00,2026-10-23 22:30:00,8546,S;D
+E011,Concert,City Stadium,2026-10-25 19:30:00,2026-10-25 22:30:00,7803,S;D
+E012,Football match,City Stadium,2026-10-27 19:30:00,2026-10-27 22:30:00,7124,S;D
+E013,Concert,City Stadium,2026-10-29 19:30:00,2026-10-29 22:30:00,8222,S;D
+E014,Concert,City Stadium,2026-10-30 19:30:00,2026-10-30 22:30:00,9572,S;D;T

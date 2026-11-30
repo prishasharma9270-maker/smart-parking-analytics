@@ -1,0 +1,4 @@
+lot_id,lot_name,capacity,hourly_rate
+S,Stadium Lot,400,40
+D,Downtown Garage,600,30
+T,Station Lot,250,20
